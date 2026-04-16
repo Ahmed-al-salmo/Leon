@@ -1,0 +1,225 @@
+@media  (max-width : 650px){
+    .interduce {
+        width : 90%;
+        left : 0%;
+        transform : translate(5% , -50%);
+        font-size: 30px;  
+    }
+    .features{
+        display : block;
+        
+    }
+    .features div {
+        width : 96%;
+        background-color : #EEE;
+    }
+    .second-content{
+        display : none;
+        width :0%;
+    }
+    .first-content {
+        flex-wrap: wrap;
+        width : 96%;
+        
+    }
+    .first-content .part-one ,   .first-content .part-two{
+        width : 96%;
+    }
+    .first-item-port , .second-item-port , .third-item-port {
+        width : 96%;
+        margin  : 2%;
+       
+    }
+    .content-protfolio{
+        flex-wrap: wrap;
+    }
+    .first-part-about , .about-bf-af{
+        justify-content: center;
+    }
+    .about-bf-af::after{
+        display : none;
+    }
+    .about-bf-af::before{
+        display : none;
+    }
+    .content-about div{
+        display : flex;
+        width : 96%;
+        margin-left : 2%;
+    }
+    .text-about-1 , .text-about-2 {
+        text-align : center;
+        margin : 70px 0px ;
+    }
+    hr{
+        width : 70%;
+        margin-left :15%; 
+    }
+    .content-about{
+        margin-left : 0%;
+    }
+    .content-page span a{
+        left : 93%;
+    }
+}
+
+@media (min-width : 651px) and (max-width : 994px){
+    .interduce {
+        width : 90%;
+        left : 0%;
+        transform : translate(5% , -50%);
+        font-size: 30px;  
+    }
+    .features {
+        display : flex;
+        flex-wrap: wrap;
+    }
+    .features div {
+        background-color : #EEE;
+        width : 48%;
+        margin : 1%;
+        flex-wrap: wrap;
+    }
+    .content-serv {
+        margin : 0;
+    }
+    .second-content{
+        display : none;
+        width :0%;
+    }
+    .first-content {
+        flex-wrap: wrap;
+        width : 100%;
+        justify-content: space-around;
+    }
+    .first-content .part-one ,   .first-content .part-two{
+        width : 48%;
+    }
+    .first-content .part-one ,   .first-content .part-two{
+        width : 48%;
+    }
+    .first-item-port , .second-item-port , .third-item-port {
+        width : 48%;
+        margin  : 1%;
+       
+    }
+    .content-protfolio{
+        flex-wrap: wrap;
+    }
+    .first-part-about , .about-bf-af{
+        justify-content: center;
+    }
+    .about-bf-af::after{
+        display : none;
+    }
+    .about-bf-af::before{
+        display : none;
+    }
+    .content-about div{
+        display : flex;
+        width : 96%;
+        margin-left : 2%;
+    }
+    .text-about-1 , .text-about-2 {
+        text-align : center;
+        margin : 70px 0px ;
+        
+    }
+    hr{
+        width : 70%;
+        margin-left :15%; 
+    }
+    .content-about{
+        margin-left : 0%;
+    }
+}
+
+@media (min-width : 994px) and (max-width : 1200px ){
+    .content-serv {
+        margin : 0;
+    }
+    .second-content{
+        display : none;
+        width :0%;
+    }
+    .first-content {
+        flex-wrap: wrap;
+        width : 100%;
+        justify-content: space-around;
+    }
+    .first-content .part-one ,   .first-content .part-two{
+        width : 48%;
+    }
+    
+}
+
+@media  (max-width : 500px){
+    .interduce {
+        width : 90%;
+        left : 0%;
+        transform : translate(5% , -50%);
+        font-size: 30px;  
+    }
+    .features{
+        display : block;
+        
+    }
+    .features div {
+        width : 96%;
+        background-color : #EEE;
+    }
+    .second-content{
+        display : none;
+        width :0%;
+    }
+    .first-content {
+        flex-wrap: wrap;
+        width : 96%;
+        
+    }
+    .first-content .part-one ,   .first-content .part-two{
+        width : 96%;
+    }
+    .first-item-port , .second-item-port , .third-item-port {
+        width : 96%;
+        margin  : 2%;
+       
+    }
+    .content-protfolio{
+        flex-wrap: wrap;
+    }
+    .first-part-about , .about-bf-af{
+        justify-content: center;
+    }
+    .about-bf-af::after{
+        display : none;
+    }
+    .about-bf-af::before{
+        display : none;
+    }
+    .content-about div{
+        display : flex;
+        width : 96%;
+        margin-left : 2%;
+    }
+    .text-about-1 , .text-about-2 {
+        text-align : center;
+        margin : 70px 0px ;
+    }
+    hr{
+        width : 70%;
+        margin-left :15%; 
+    }
+    .content-about{
+        margin-left : 0%;
+    }
+    .title-serv .title-first {
+        font-size : 50px
+    }
+    .title-protfolio .first-portfolio-title {
+        font-size : 50px;
+    }
+    .content-page .link-content a {
+        font-size : 25px;
+    }
+}

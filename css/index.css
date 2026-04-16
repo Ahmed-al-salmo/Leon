@@ -1,0 +1,532 @@
+*{
+    margin : 0;
+}
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+nav {
+    height : 65px;
+    /* background-color : #EEE; */
+    display :flex;
+    justify-content : space-between;
+    padding-right : 10%;
+    padding-left : 10%;
+    align-items: center;
+}
+nav img{
+    width : 90px;
+    height : 60%;
+}
+.icon {
+    display : flex;
+    flex-wrap : wrap;
+    width : 42px;
+    height : 27px;
+    overflow: hidden;
+    
+}
+.icon span {
+    background-color : black;
+    height : 2px;
+    width : 50px;
+    margin-bottom : 5px;
+    
+}
+.second-lin {
+    transform : translatex(75%);
+    transition-duration : 0.4s;
+}
+.icon:hover .second-lin {
+    transform : translatex(0);
+    transition-duration: 0.4s;
+    
+}
+.lander {
+    width : 100%;
+    height : 690px;
+    background-image: url(../image-2/lander.jpg);
+    background-size : cover;
+    /* position: relative; */
+    z-index: -1;
+}
+.interduce {
+    display : flex;
+    width : 25%;
+    flex-wrap: wrap;
+    position: absolute;
+    top : 50%;
+    left : 50%;
+    transform : translate(-50% , -50%);
+}
+.interduce h1{
+    width : 100%;
+    text-align : center;
+    font-size : 50px;
+    color : #10cab7;
+    margin-bottom: 15px;
+    letter-spacing: -2px;
+}
+.interduce p{
+    width : 100%;
+    text-align: center;
+    font-size: 15px;
+    letter-spacing: 2px;
+    /* line-height:; */
+}
+.features{
+    padding-top : 60px; 
+    padding-bottom: 60px;
+    display : flex;
+    justify-content : center;
+    background-color : #EEE;
+}
+.features div {
+    height : 200px;
+    width : 20%;
+    display : flex;
+    justify-content : center;
+    flex-wrap: wrap;
+    margin : 2%;
+}
+.fa-3x {
+    /* text-align : center; */
+    color : #10cab7;
+    flex-wrap: wrap;
+    /* height : 80px; */
+}
+h3 {
+    margin-top : 15px;
+    width : 100%;
+    text-align : center;
+    font-weight : bold;
+}
+.features p {
+    text-align : center;
+    color : rgba(0, 0, 0, 0.329)
+}
+.title-serv {
+    display : flex;
+    flex-wrap: wrap;
+}
+.title-serv div{
+    width : 100%;
+    text-align : center;
+    font-weight: bold;
+}
+.title-serv .title-first {
+    padding-top : 70px;
+    font-size : 75px;
+    color : rgba(0, 0, 0, 0.178);
+}
+.services .title-second{
+    color : rgba(0, 0, 0, 0.541);
+    padding-bottom: 30px;;
+}
+/*------*/
+.content-serv {
+    display : flex;
+    margin-left : 10%;
+    margin-top : 50px; 
+    margin-bottom : 100px; 
+}
+/*--------*/
+.first-content{
+    margin-left : 5%;
+    width : 50%;
+    display : flex;
+}
+.first-content .part-one{
+    width : 50%;
+    display :flex;
+    flex-wrap : wrap;
+    justify-content: space-between;
+}
+.part-one div {
+    width : 100%;
+}
+.part-one .first-item-sr {
+    display : flex;
+    flex-wrap: wrap;
+    margin-top : 40px;
+}
+.part-one .second-item-sr{
+    display : flex;
+    flex-wrap: wrap;
+    margin-top : 40px;
+}
+
+.part-one .first-item-sr .fa-2x{
+    width : 15%;
+    color : #10cab7;
+}
+.part-one .second-item-sr .fa-2x{
+    width : 15%;
+    color : #10cab7;
+}
+
+.part-one  h3 {
+    width : 81%;
+    text-align :start;
+    margin : 2%;
+    margin-bottom : 5%; 
+}
+
+.part-one  p {
+    width : 87%;
+    padding-left : 13%;
+}
+
+
+.first-content .part-two {
+    width : 50%;
+    display :flex;
+    flex-wrap : wrap;
+    justify-content: space-between;
+}
+.part-two div {
+    width :100%;
+}
+.part-two .third-item-sr {
+    display : flex;
+    flex-wrap: wrap;
+    margin-top : 40px;
+}
+.part-two .third-item-sr .fa-2x{
+    width : 15%;
+    color : #10cab7; 
+}
+.part-two .third-item-sr h3 {
+    width : 81%;
+    text-align :start;
+    margin : 2%;
+    margin-bottom : 5%; 
+}
+.part-two .third-item-sr p {
+    width : 87%;
+    padding-left : 13%;
+}
+.part-two  p {
+    width : 87%;
+    padding-left : 13%;
+}
+
+/*------------*/
+.part-two .fourth-item-sr {
+    display : flex;
+    flex-wrap: wrap;
+    margin-top : 40px;
+}
+.part-two .fourth-item-sr .fa-2x{
+    width : 15%;
+    color : #10cab7; 
+}
+.part-two .fourth-item-sr h3 {
+    width : 81%;
+    text-align :start;
+    margin : 2%;
+    margin-bottom : 5%; 
+}
+.part-two .fourth-item-sr p {
+    width : 87%;
+    padding-left : 13%;
+}
+.part-two  p {
+    width : 87%;
+    padding-left : 13%;
+}
+.second-content {
+    width : 40%;
+    margin-right : 5%; 
+    display : flex;
+    justify-content : center;
+    align-items : center;
+}
+.image-second-cont {
+    width : 240px;
+    background-image : url("../image-2/services.jpg");
+    height : 320px;
+    background-size : cover; 
+    position : relative;
+}
+.image-second-cont::after{
+    content : " ";
+    width : 100px;
+    height : 400px;
+    position : absolute;
+    background-color : rgb(40 47 103);
+    right : -25px;
+    top : -40px;
+    z-index: -1;
+}
+.content-serv p {
+    color : rgba(0, 0, 0, 0.438);
+}
+.portfolio {
+    background-color : #EEE;
+}
+.title-protfolio {
+    text-align :center;
+}
+.first-portfolio-title {
+    padding-top : 70px; 
+    font-size : 75px;
+    font-weight : bold;
+    color : rgba(0, 0, 0, 0.062) ;
+
+}
+.second-portfolio-title {
+    color : rgba(0, 0, 0, 0.301);
+    font-weight : bold;
+    
+}
+.content-protfolio{
+    display : flex;
+    /* height : 800px; */
+    justify-content :center;
+    padding-top : 80px; 
+    padding-bottom : 80px;
+}
+.first-item-port , .second-item-port , .third-item-port { 
+    width : 22%;
+    display : flex;
+    height : 350px;
+    flex-wrap: wrap;
+    background-color : white;
+    
+}
+.first-item-port .space-for-img  {
+    background-image : url("../image-2/portfolio-1.jpg");
+}
+.second-item-port .space-for-img {
+    background-image : url("../image-2/portfolio-2.jpg");
+}
+.second-item-port {
+    margin : 0px 2%;
+}
+.third-item-port .space-for-img {
+    background-image: url("../image-2/portfolio-3.jpg");
+}
+.content-protfolio div .space-for-img {
+    width : 100%;
+    height : 200px;
+    background-size : cover;
+}
+.content-protfolio h3 {
+    margin : 20px 6px ;
+    /* text-align: start; */
+}
+.content-protfolio p{
+    margin : 2%;
+    color :rgba(0, 0, 0, 0.438);
+}
+.title-about{
+    padding-top : 80px; 
+    font-size : 75px;
+    font-weight : bold;
+    color :rgba(0, 0, 0, 0.062);
+    text-align : center;
+}
+.title-explain {
+    text-align : center;
+    color :rgba(0, 0, 0, 0.425);
+    font-weight : bold;
+    margin-bottom : 80px;
+
+}
+.content-about {
+    display: flex;
+    flex-wrap: wrap;
+    margin-left  :10%;
+}
+.content-about div{
+    display : flex;
+    width : 40%;
+}
+.secont-part-about {
+    width : 50%;
+}
+
+
+.first-part-about img {
+    width : 240px;
+}
+
+.about-bf-af{
+    position : relative;
+}
+.about-bf-af::before {
+    content : " ";
+    position : absolute;
+    width : 100px;
+    height : 530px;
+    background-color : #EEE;
+    top : -85px;
+    left : -50px;
+    z-index : -1;
+}
+.about-bf-af::after{
+    content: "I";
+    position: absolute;
+    right: -192px;
+    top: -150px;
+    font-size: 450px;
+    color: #10cab7;
+    font-weight: bold;
+    z-index: -1;
+}
+.secont-part-about {
+    display : flex;
+    flex-wrap: wrap;
+
+}
+.secont-part-about div {
+    width : 100%;
+}
+.text-about-1 {
+    font-weight: bold;
+    line-height: 2;
+}
+.text-about-2 {
+    line-height: 2;
+    color : rgba(0, 0, 0, 0.452);
+}
+hr {
+    width: 67%;
+    /* display: inline-block; */
+    height: 2px;
+    background-color: #10cab7;
+}
+.content-page { 
+    background-color : #EEE;
+    margin-top : 120px; 
+}
+.titlecontent-1 {
+    font-size : 70px;
+    font-weight : bold; 
+    padding-top : 100px;
+    color :rgba(0, 0, 0, 0.212)
+}
+.content-page div {
+    text-align : center;
+}
+.titlecontent-2 {
+    margin-bottom : 80px;
+    color :rgba(0, 0, 0, 0.425);
+    font-weight : bold;
+}
+.content-page .discrib {
+    font-size : 32px;
+    color: rgb(53 53 114);
+    font-weight: 800;
+    letter-spacing: -2px;
+    margin-bottom : 15px;
+}
+.link-content {
+    padding-bottom : 30px;
+
+}
+a {
+    text-decoration-line: none;
+    color : #10cab7;
+    font-weight : 800;
+    letter-spacing: -2px;
+    font-size : 32px;
+}
+.instruction {
+    display : flex;
+    justify-content: center;
+    padding-bottom : 30px;
+}
+.instruction i {
+    margin-left : 1%;
+    color: rgb(0 0 0 / 81%);
+}
+.instruction div {
+    color: rgb(0 0 0 / 81%);
+    letter-spacing: -0.5px;
+    padding-bottom : 100px;
+}
+footer {
+    background-color :rgb(53 53 114);
+    padding : 32px 0px ;
+    text-align: center;
+}
+.foot-cont {
+    color : #EEE;
+    letter-spacing: 0.5px;
+    font-weight: bold;
+}
+.foot-cont span {
+    color : #10cab7
+}
+.lander .list {
+    background-color: #e4e0e0;
+    width: 200px;
+    height: 250px;
+    position: relative;
+    left : calc( 90% - 200px );
+    top: 17px;
+    display : none;
+}
+.list::before {
+    content: " ";
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    left: calc(100% - 32px);
+    border: 16px solid #adadad;
+    border-top-color: transparent;
+    border-right-color: transparent;
+    border-left-color: transparent;
+    top: -31px;
+}
+
+.point {
+    position : absolute;
+    width : 50px;
+    height : 25px;
+    border-radius: 50%;
+    background-color : transparent;
+    left : calc( 90% - 40px );
+    top: 40px;
+}
+.point:hover .list{
+    display: flex;
+    flex-wrap: wrap;
+    z-index: 1;
+}
+.lander .list a{
+    color : black;
+    font-size: 16px;
+    font-weight: 100;
+    letter-spacing: 2px;
+    width : 100%;
+    margin-left : 10px; 
+    transition-duration : 0.3s ;
+}
+.lander .list hr {
+    width : 100%;
+    background-color : rgba(0, 0, 0, 0.726);
+    height : 1px;
+    margin : 12px 1px;
+}
+.link-in-list {
+    padding-top : 12px;
+}
+.lander .list a:hover {
+    margin-left : 20px;
+
+}
+.content-page span a {
+    position: relative;
+    text-align: end;
+    left: 97%;
+    bottom: 2%;
+    color: white;
+    font-size: 20px;
+    font-weight: 100;
+    background-color: #000000;
+    padding: 6px;
+    border-radius: 50%;
+    position  :fixed;
+}
